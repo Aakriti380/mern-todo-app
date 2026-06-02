@@ -15,9 +15,14 @@ export default function AddTask() {
         event.preventDefault();
         
         try{
-           const response=await axios.post("http://localhost:5000/add-task",taskData)
+            const token = localStorage.getItem("token");
+           const response=await axios.post("http://localhost:5000/add-task",taskData, {
+    headers: {
+      authorization: token,
+    },
+  })
               console.log(response.data);
-              navigate('/tasks'); // Navigate back to the task list after adding a task
+              navigate('/'); // Navigate back to the task list after adding a task
         }catch(error){
             console.error("Error adding task:", error.message);
         }

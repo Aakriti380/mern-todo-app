@@ -26,3 +26,16 @@
 .nav-links li a:hover{
     text-decoration: underline;
 }
+
+.logout-btn{
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.logout-btn:hover{
+    background-color: darkred;
+}
