@@ -1,0 +1,21 @@
+.task-list{
+    display: flex;
+     gap: 10px;
+     list-style: none;
+     padding: 0;
+     margin: 20;
+     grid-template-columns:50px 1fr 2fr
+}
+
+.list-header{
+    font-weight:bold;
+    padding:10px;
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+}
+
+.list-item{
+    padding:10px;
+    border: 1px solid #ccc;
+    background-color: #f0f0f0;
+}
